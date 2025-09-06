@@ -1,16 +1,71 @@
-# This is a sample Python script.
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+import time
 
-# Press Shift+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+driver = webdriver.Chrome()
+driver.get("https://www.saucedemo.com/")
+
+time.sleep(1)
+username = driver.find_element(By.ID, "user-name")
+username.send_keys("problem_user")
+time.sleep(1)
+password = driver.find_element(By.NAME, "password")
+password.send_keys("secret_sauce")
+time.sleep(1)
+login_btn = driver.find_element(By.CSS_SELECTOR, "input#login-button")
+login_btn.click()
+
+time.sleep(5)
+driver.quit()
+
+# Test two
+driver = webdriver.Chrome()
+driver.get("https://www.saucedemo.com/")
+
+time.sleep(1)
+username = driver.find_element(By.ID, "user-name")
+username.send_keys("performance_glitch_user")
+time.sleep(1)
+password = driver.find_element(By.NAME, "password")
+password.send_keys("secret_sauce")
+time.sleep(1)
+login_btn = driver.find_element(By.CSS_SELECTOR, "input#login-button")
+login_btn.click()
+
+time.sleep(5)
+driver.quit()
+
+# Test 3
+driver = webdriver.Chrome()
+driver.get("https://www.saucedemo.com/")
+
+time.sleep(1)
+username = driver.find_element(By.ID, "user-name")
+username.send_keys("error_user")
+time.sleep(1)
+password = driver.find_element(By.NAME, "password")
+password.send_keys("secret_sauce")
+time.sleep(1)
+login_btn = driver.find_element(By.CSS_SELECTOR, "input#login-button")
+login_btn.click()
+
+time.sleep(5)
+driver.quit()
 
 
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
+# Test 4
+driver = webdriver.Chrome()
+driver.get("https://www.saucedemo.com/")
 
+time.sleep(1)
+username = driver.find_element(By.ID, "user-name")
+username.send_keys("visual_user")
+time.sleep(1)
+password = driver.find_element(By.NAME, "password")
+password.send_keys("secret_sauce")
+time.sleep(1)
+login_btn = driver.find_element(By.CSS_SELECTOR, "input#login-button")
+login_btn.click()
 
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
-
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
+time.sleep(5)
+driver.quit()
